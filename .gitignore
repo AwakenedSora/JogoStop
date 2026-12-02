@@ -1,0 +1,27 @@
+# Android Studio / Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# Servidor (WebService)
+servidor/node_modules/
+servidor/dados/*.json
+servidor/dados/*.tmp
+
+# Configurações locais do editor
+.vscode/
+
+# Arquivos gerados / sensíveis
+*.apk
+*.aab
+*.jks
+*.keystore
+*.log

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">STOP!</string>
+
+    <!-- Tela inicial -->
+    <string name="logo_texto">STOP</string>
+    <string name="subtitulo">Adedonha solo contra o relógio</string>
+    <string name="seu_recorde">Seu recorde</string>
+    <string name="pontos">pontos</string>
+    <string name="hint_apelido">Seu apelido</string>
+    <string name="erro_apelido">Digite um apelido para registrar suas partidas</string>
+    <string name="dificuldade">Dificuldade</string>
+    <string name="facil">Fácil</string>
+    <string name="normal">Normal</string>
+    <string name="dificil">Difícil</string>
+    <string name="info_dificuldade">%1$d s por rodada · %2$d categorias · pontos %3$s</string>
+    <string name="nova_partida">Nova partida</string>
+    <string name="historico">Histórico de jogadas</string>
+    <string name="como_jogar">Como jogar</string>
+    <string name="entendi">Entendi</string>
+    <string name="servidor_atual">WebService: %1$s · tocar para alterar</string>
+    <string name="servidor_titulo">Endereço do WebService</string>
+    <string name="servidor_mensagem">No emulador use http://10.0.2.2:3000. Em um celular, use o IP do computador que roda o servidor (ex.: http://192.168.0.10:3000).</string>
+    <string name="servidor_padrao">Padrão</string>
+    <string name="servidor_invalido">O endereço deve começar com http:// ou https://</string>
+    <string name="salvar">Salvar</string>
+    <string name="cancelar">Cancelar</string>
+    <plurals name="partidas_pendentes">
+        <item quantity="one">%d partida jogada offline aguardando envio</item>
+        <item quantity="many">%d partidas jogadas offline aguardando envio</item>
+        <item quantity="other">%d partidas jogadas offline aguardando envio</item>
+    </plurals>
+    <plurals name="partidas_enviadas">
+        <item quantity="one">%d partida pendente enviada ao servidor</item>
+        <item quantity="many">%d partidas pendentes enviadas ao servidor</item>
+        <item quantity="other">%d partidas pendentes enviadas ao servidor</item>
+    </plurals>
+    <string name="regras_texto">• Cada partida tem 3 rodadas. Em cada uma, uma letra é sorteada e aparecem algumas categorias (Nome, Animal, Fruta, País…).\n\n• Escreva, para cada categoria, uma palavra que comece com a letra sorteada. O campo fica verde (✓) quando a palavra é aceita, amarelo (?) quando não está no dicionário e vermelho (✗) quando começa com outra letra.\n\n• Cada palavra certa vale 10 pontos. Acertando todas as categorias, a rodada é perfeita: +20 pontos.\n\n• Aperte STOP antes do tempo acabar com a rodada perfeita e ganhe +1 ponto por segundo que sobrou. Se o tempo acabar, a rodada termina sozinha.\n\n• Na dificuldade Normal os pontos valem x1,5 e na Difícil x2, mas há menos tempo e mais categorias.\n\n• Acentos e maiúsculas não importam.</string>
+
+    <!-- Partida -->
+    <string name="desistir_desc">Desistir da partida</string>
+    <string name="rodada_x_de_y">Rodada %1$d de %2$d</string>
+    <string name="pontos_label">Pontos</string>
+    <string name="tempo_label">Tempo</string>
+    <string name="sorteando_letra">Sorteando a letra…</string>
+    <string name="dica_rodada">Preencha tudo com a letra %1$c e aperte STOP!</string>
+    <string name="hint_resposta">%1$s com %2$c…</string>
+    <string name="status_valida">+%1$d</string>
+    <string name="status_letra_errada">Deve começar com %1$c</string>
+    <string name="status_nao_encontrada">Não reconhecida</string>
+    <string name="stop">STOP!</string>
+
+    <string name="resumo_titulo_stop">STOP! · Rodada %1$d</string>
+    <string name="resumo_titulo_tempo">Tempo esgotado! · Rodada %1$d</string>
+    <string name="resumo_letra">Letra %1$c</string>
+    <string name="resumo_em_branco">(em branco)</string>
+    <string name="resumo_letra_errada">letra errada</string>
+    <string name="resumo_nao_reconhecida">não reconhecida</string>
+    <string name="resumo_bonus_perfeita">Rodada perfeita: +%1$d</string>
+    <string name="resumo_bonus_tempo">Bônus de tempo (STOP antecipado): +%1$d</string>
+    <string name="resumo_multiplicador">Multiplicador %1$s: %2$s</string>
+    <string name="resumo_total">Total da rodada: %1$d pontos</string>
+    <string name="resumo_dica_bonus">Dica: acerte todas as categorias e aperte STOP antes do tempo acabar para ganhar bônus.</string>
+    <string name="proxima_rodada">Próxima rodada</string>
+    <string name="ver_resultado">Ver resultado</string>
+
+    <string name="fim_de_jogo">Fim de jogo</string>
+    <string name="pontuacao_final">Pontuação final</string>
+    <string name="novo_recorde">🎉 Novo recorde!</string>
+    <string name="recorde_atual">Seu recorde: %1$d pontos</string>
+    <string name="detalhes_partida">%1$d de %2$d categorias certas · %3$s · %4$s</string>
+    <string name="enviando">Enviando partida ao WebService…</string>
+    <string name="envio_ok">✓ Partida registrada no servidor (id %1$s)</string>
+    <string name="envio_falha">⚠ %1$s</string>
+    <string name="jogar_novamente">Jogar novamente</string>
+    <string name="tela_inicial">Tela inicial</string>
+
+    <string name="desistir_titulo">Desistir da partida?</string>
+    <string name="desistir_mensagem">O tempo fica pausado. Se desistir, a partida atual será perdida e não será registrada.</string>
+    <string name="desistir">Desistir</string>
+    <string name="continuar_jogando">Continuar jogando</string>
+
+    <!-- Histórico -->
+    <string name="historico_titulo">Histórico de Jogadas</string>
+    <string name="voltar">Voltar</string>
+    <string name="atualizar">Atualizar</string>
+    <string name="aba_recentes">Últimas 10</string>
+    <string name="aba_top">Top 10</string>
+    <string name="sub_recentes">As 10 partidas mais recentes registradas no WebService</string>
+    <string name="sub_top">As 10 maiores pontuações registradas no WebService</string>
+    <string name="consultando">Consultando o WebService…</string>
+    <string name="historico_vazio">Nenhuma partida registrada ainda.\nJogue uma partida para ela aparecer aqui!</string>
+    <string name="historico_erro">Não foi possível consultar o histórico.\n%1$s</string>
+    <string name="tentar_novamente">Tentar novamente</string>
+    <string name="item_detalhes">⏱ %1$s · %2$s</string>
+    <string name="recorde_badge">★ recorde</string>
+    <plurals name="resumo_registros">
+        <item quantity="one">%1$s · %2$d registro</item>
+        <item quantity="many">%1$s · %2$d registros</item>
+        <item quantity="other">%1$s · %2$d registros</item>
+    </plurals>
+</resources>

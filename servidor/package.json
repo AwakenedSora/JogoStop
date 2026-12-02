@@ -1,0 +1,13 @@
+{
+  "name": "jogo-stop-webservice",
+  "version": "1.0.0",
+  "description": "WebService REST (JSON) que registra e consulta as partidas do Jogo STOP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/texto_categoria"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="@color/texto"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            tools:text="Animal" />
+
+        <TextView
+            android:id="@+id/texto_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            tools:text="+10" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/caixa_resposta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/campo_neutro"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="14dp"
+        android:paddingEnd="10dp">
+
+        <EditText
+            android:id="@+id/campo_resposta"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@null"
+            android:importantForAutofill="no"
+            android:inputType="textCapWords|textNoSuggestions"
+            android:maxLength="40"
+            android:maxLines="1"
+            android:minHeight="52dp"
+            android:textColor="@color/texto"
+            android:textColorHint="@color/texto_secundario"
+            android:textSize="18sp"
+            tools:hint="Qualquer animal com M…" />
+
+        <TextView
+            android:id="@+id/texto_icone"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:gravity="center"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            tools:text="✓" />
+    </LinearLayout>
+</LinearLayout>

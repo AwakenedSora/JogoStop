@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identidade visual: vermelho "placa de PARE" + amarelo -->
+    <color name="vermelho">#D62828</color>
+    <color name="vermelho_escuro">#9D0208</color>
+    <color name="vermelho_claro">#FDE7E7</color>
+    <color name="amarelo">#FCBF49</color>
+    <color name="laranja">#F77F00</color>
+    <color name="laranja_escuro">#B86200</color>
+    <color name="ambar_claro">#FFF3D6</color>
+    <color name="verde">#1E8F5A</color>
+    <color name="verde_claro">#E2F5EC</color>
+
+    <color name="fundo">#FFF8EE</color>
+    <color name="superficie">#FFFFFF</color>
+    <color name="superficie_suave">#F3ECE1</color>
+    <color name="borda">#E6DCCB</color>
+    <color name="texto">#2B2D42</color>
+    <color name="texto_secundario">#6B6E80</color>
+    <color name="branco">#FFFFFF</color>
+
+    <!-- Pódio do histórico -->
+    <color name="ouro_fundo">#FFF4C7</color>
+    <color name="ouro_borda">#E0A800</color>
+    <color name="prata_fundo">#EEF1F5</color>
+    <color name="prata_borda">#9AA3B2</color>
+    <color name="bronze_fundo">#F8E4D3</color>
+    <color name="bronze_borda">#C27A3E</color>
+
+    <color name="icone_fundo">#FCBF49</color>
+</resources>

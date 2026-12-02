@@ -1,0 +1,6 @@
+# Mantém as quebras de linha certas em qualquer sistema (o gradlew não roda com CRLF)
+* text=auto
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary

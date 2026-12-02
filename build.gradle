@@ -1,0 +1,4 @@
+// Arquivo de build raiz: apenas declara o plugin Android usado pelo módulo :app
+plugins {
+    id 'com.android.application' version '9.4.1' apply false
+}
